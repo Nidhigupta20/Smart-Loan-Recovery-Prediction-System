@@ -1,0 +1,6 @@
+*.pkl
+*.joblib
+*.csv
+venv/
+__pycache__/
+*.png
